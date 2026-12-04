@@ -1,0 +1,62 @@
+# robots.txt
+# Website: https://www.chalapathipharmacy.ac.in/
+
+User-agent: *
+Allow: /
+
+# Restrict private/system directories
+Disallow: /admin/
+Disallow: /private/
+Disallow: /student-dashboard/
+Disallow: /sign-in/
+Disallow: /sign-up/
+Disallow: /studio/
+Disallow: /api/
+Disallow: /_next/
+
+# Explicitly allow Google crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Storebot-Google
+Allow: /
+
+# Allow Bing
+User-agent: Bingbot
+Allow: /
+
+# Allow DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Allow Yahoo
+User-agent: Slurp
+Allow: /
+
+# Allow Yandex
+User-agent: Yandex
+Allow: /
+
+# Allow Baidu
+User-agent: Baiduspider
+Allow: /
+
+Sitemap: https://www.chalapathipharmacy.ac.in/sitemap.xml
